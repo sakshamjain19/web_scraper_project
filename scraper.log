@@ -1,0 +1,12 @@
+2026-03-02 20:09:53,018 - INFO - Scheduler started
+2026-03-02 20:09:53,018 - INFO - Scraping started
+2026-03-02 20:09:55,923 - ERROR - Error occurred: could not convert string to float: 'Â51.77'
+2026-03-02 20:12:23,004 - INFO - Scraping started
+2026-03-02 20:12:25,433 - INFO - Data scraped successfully
+2026-03-02 20:12:25,435 - INFO - Scheduler started
+2026-03-02 20:14:53,895 - INFO - Scraping started
+2026-03-02 20:14:56,774 - INFO - Data scraped successfully
+2026-03-02 20:14:56,775 - INFO - Scheduler started
+2026-03-02 20:18:25,124 - INFO - Scraping started
+2026-03-02 20:18:28,192 - INFO - Data scraped successfully
+2026-03-02 20:18:28,196 - INFO - Scheduler started
