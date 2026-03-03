@@ -14,3 +14,6 @@ This project automatically scrapes book data (title and price) from a website an
 ## How to Run
 pip install -r requirements.txt
 python scraper.py
+
+## Author Name
+Saksham Jain
